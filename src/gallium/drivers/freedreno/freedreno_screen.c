@@ -978,6 +978,10 @@ fd_screen_create(struct fd_device *dev, struct renderonly *ro)
 	case 430:
 		fd4_screen_init(pscreen);
 		break;
+	case 505:
+	case 506:
+	case 508:
+	case 509:
 	case 510:
 	case 530:
 	case 540:
